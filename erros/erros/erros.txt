@@ -1,0 +1,7 @@
+Linha 2: ID deveria ser id, pois JavaScript diferencia letras maiúsculas e minúsculas.
+Linha 5: falta await antes de fetch(url).
+Linha 11: falta await antes de resposta.json() e os parênteses em json().
+Linha 7: está faltando o ! antes de resposta.ok.
+Linha 13: deveria ser title em vez de titulo.
+Linha 1: falta async antes de function.
+Linhas 15 e 16: a variável erro não foi declarada no catch. O correto é catch (erro).
